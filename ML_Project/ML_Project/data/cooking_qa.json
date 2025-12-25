@@ -1,0 +1,390 @@
+[
+  {
+    "question": "How do I make a perfect risotto?",
+    "answer": "To make perfect risotto: 1) Use arborio or carnaroli rice. 2) Toast the rice in butter/oil for 2-3 minutes. 3) Add warm stock one ladle at a time, stirring constantly. 4) Wait until each addition is absorbed before adding more. 5) Cook for 18-20 minutes until rice is creamy but still has a slight bite (al dente). 6) Finish with butter and parmesan, stirring vigorously. The key is constant stirring and patience!"
+  },
+  {
+    "question": "What's the difference between baking soda and baking powder?",
+    "answer": "Baking soda is pure sodium bicarbonate and needs an acid (like buttermilk, yogurt, or lemon juice) to activate. Baking powder contains baking soda plus an acid (cream of tartar) and works with liquid alone. Use baking soda when your recipe has acidic ingredients; use baking powder for recipes without acids. They're not interchangeable in equal amounts."
+  },
+  {
+    "question": "How long should I marinate chicken?",
+    "answer": "For chicken breasts, marinate for 2-6 hours for best results. You can marinate up to 24 hours, but acidic marinades (with lemon, vinegar, or yogurt) shouldn't go longer than 12 hours or the meat becomes mushy. For quick marinades (30 minutes), use more acid or enzymes. Always marinate in the refrigerator, never at room temperature."
+  },
+  {
+    "question": "What temperature should I bake cookies at?",
+    "answer": "Most cookies bake best at 350°F (175°C). For chewier cookies, try 325°F (165°C) for a longer time. For crispier cookies, use 375°F (190°C). The standard is 350°F for 10-12 minutes, but always check your specific recipe. Watch for golden edges - that's usually the sign they're done!"
+  },
+  {
+    "question": "Can I substitute butter with oil in baking?",
+    "answer": "Yes, but results will differ. Use 3/4 cup oil for every 1 cup butter. Oil makes cakes moister but less fluffy since butter adds air when creamed. Oil works great for muffins and quick breads. For cookies, stick with butter for better texture and flavor. For cakes where moisture matters (like chocolate cake), oil is excellent."
+  },
+  {
+    "question": "How do I know when steak is medium-rare?",
+    "answer": "For medium-rare steak, the internal temperature should be 130-135°F (54-57°C). Use a meat thermometer for accuracy. Without one, use the finger test: press the steak - it should feel like the fleshy part of your palm when you touch your thumb to your middle finger. It should be warm red center with some pink. Let it rest 5-10 minutes after cooking."
+  },
+  {
+    "question": "Why did my cake sink in the middle?",
+    "answer": "Common reasons: 1) Opening the oven door too early - wait at least 3/4 of baking time. 2) Too much leavening agent (baking powder/soda). 3) Underbaking - test with toothpick. 4) Oven temperature too high - use an oven thermometer. 5) Too much liquid in batter. 6) Overmixing the batter. Make sure ingredients are room temperature and measure accurately."
+  },
+  {
+    "question": "How do I cook pasta al dente?",
+    "answer": "Al dente means 'to the tooth' - pasta should be tender but firm when bitten. Cook in heavily salted boiling water (1 tablespoon salt per 4 quarts water). Follow package time but test 2 minutes before. Bite a piece - it should have slight resistance in the center. Drain immediately, don't rinse (unless making cold pasta salad). Reserve some pasta water for sauce."
+  },
+  {
+    "question": "What's the best way to cook salmon?",
+    "answer": "Pan-searing is excellent: Pat salmon dry, season both sides. Heat oil in pan over medium-high. Place skin-side down, press gently. Cook 4-5 minutes without moving. Flip and cook 2-3 minutes more. Internal temp should reach 145°F (63°C). The salmon should be opaque and flake easily. For oven: bake at 400°F for 12-15 minutes."
+  },
+  {
+    "question": "How do I prevent my scrambled eggs from being watery?",
+    "answer": "Tips: 1) Use low to medium-low heat. 2) Don't add milk or cream - use a small pat of butter instead. 3) Cook slowly, stirring gently and constantly. 4) Remove from heat when eggs are still slightly wet - they'll continue cooking. 5) Don't overcook. 6) Add salt at the end (salt early can make them watery). Patience is key!"
+  },
+  {
+    "question": "What herbs go well with chicken?",
+    "answer": "Classic herbs for chicken: rosemary, thyme, sage, oregano, basil, tarragon, and parsley. For roasting, use rosemary and thyme. For Italian dishes, use basil and oregano. For French cooking, try tarragon. Sage is great with butter for pan-seared chicken. Fresh herbs are best added near the end; dried herbs can go in earlier."
+  },
+  {
+    "question": "How do I make gravy from pan drippings?",
+    "answer": "After roasting meat, pour drippings into measuring cup. Skim fat off top, reserve 2-3 tablespoons. In the roasting pan on stovetop, add the fat back. Whisk in equal amount of flour, cook 1-2 minutes. Gradually whisk in 2 cups stock or water, scraping up browned bits. Simmer until thickened, 5-10 minutes. Season with salt and pepper. Strain if desired."
+  },
+  {
+    "question": "Why is my bread dense and not fluffy?",
+    "answer": "Common issues: 1) Not enough kneading - gluten needs development. 2) Not enough rising time or too cold environment. 3) Too much flour - measure correctly by spooning into cup. 4) Old or dead yeast - test yeast in warm water first. 5) Water too hot (killed yeast) or too cold (didn't activate). 6) Not enough salt affects structure. Proper kneading and rising are crucial."
+  },
+  {
+    "question": "How do I caramelize onions?",
+    "answer": "Slice onions thinly. Heat butter and oil in pan over medium heat. Add onions and salt. Cook, stirring occasionally, for 30-45 minutes. Don't rush - low and slow is key. If they start to burn, lower heat and add a splash of water. They're done when deep golden brown and sweet. Stir more frequently toward the end. Patience yields the best results!"
+  },
+  {
+    "question": "What's the ratio for cooking rice?",
+    "answer": "For white rice: 1 cup rice to 2 cups water. For brown rice: 1 cup rice to 2.5 cups water. Bring to boil, reduce to simmer, cover, and don't lift the lid! White rice takes 18-20 minutes, brown rice 45-50 minutes. Let rest covered for 5 minutes after cooking. Fluff with fork. Rinse rice before cooking for fluffier results."
+  },
+  {
+    "question": "How do I make chicken stock from scratch?",
+    "answer": "Use chicken bones/carcass, 2 carrots, 2 celery stalks, 1 onion (quartered), 2 bay leaves, peppercorns, and parsley. Cover with cold water (about 4 quarts). Bring to boil, then simmer on low for 3-4 hours, skimming foam occasionally. Don't let it boil rapidly. Strain through fine mesh. Let cool, then refrigerate. Remove fat layer on top. Freeze in portions."
+  },
+  {
+    "question": "Why won't my whipped cream thicken?",
+    "answer": "Solutions: 1) Cream must be heavy cream (35%+ fat) and very cold. 2) Chill bowl and beaters in freezer for 15 minutes. 3) Don't overbeat or it turns to butter. 4) Add sugar gradually once soft peaks form. 5) If you've overbeaten, fold in a little fresh cream. 6) Avoid ultra-pasteurized cream if possible - it doesn't whip as well."
+  },
+  {
+    "question": "How long should I rest meat after cooking?",
+    "answer": "Rest time depends on size: Small cuts (chicken breast, steak) - 5-10 minutes. Large roasts - 15-20 minutes. Whole turkey or large roast - 20-30 minutes. Cover loosely with foil to keep warm. This allows juices to redistribute throughout the meat instead of running out when cut. Temperature will rise 5-10°F during resting (carryover cooking)."
+  },
+  {
+    "question": "What's the secret to crispy oven-baked fries?",
+    "answer": "1) Cut potatoes into even pieces. 2) Soak in cold water for 30 minutes to remove starch. 3) Dry thoroughly with towels. 4) Toss with cornstarch or potato starch, then oil. 5) Spread in single layer on preheated baking sheet. 6) Bake at 425°F, flipping halfway through, 30-40 minutes total. Don't overcrowd! Space allows moisture to escape, creating crispiness."
+  },
+  {
+    "question": "How do I properly season a cast iron pan?",
+    "answer": "1) Wash pan with soap and hot water, dry completely. 2) Apply thin layer of vegetable oil or flaxseed oil all over (inside, outside, handle). 3) Wipe off excess - it should look almost dry. 4) Place upside down in 450°F oven for 1 hour with foil below to catch drips. 5) Let cool in oven. 6) Repeat 3-4 times for best results. This builds up the non-stick patina."
+  },
+  {
+    "question": "What vegetables can I roast together?",
+    "answer": "Good combinations: 1) Root vegetables (carrots, potatoes, parsnips, beets) - similar cook times. 2) Brussels sprouts, cauliflower, and broccoli. 3) Bell peppers, zucchini, and onions. 4) Butternut squash and red onion. Cut vegetables to similar sizes for even cooking. Harder vegetables need longer times or smaller pieces. Roast at 400-425°F, tossing halfway through."
+  },
+  {
+    "question": "How do I fix salty soup?",
+    "answer": "Remedies: 1) Add potato chunks - they absorb salt, then remove them. 2) Dilute with unsalted stock or water. 3) Add acid (lemon juice or vinegar) to balance flavor. 4) Add cream or coconut milk to mellow saltiness. 5) Add sugar (tiny amount) to balance. 6) Bulk up soup with more unsalted ingredients like vegetables or beans. Prevention: salt at the end!"
+  },
+  {
+    "question": "What's the difference between sautéing and stir-frying?",
+    "answer": "Sautéing uses medium-high heat with small amount of fat, tossing food in the pan. Cooking is continuous but not rushed. Stir-frying uses very high heat (usually in a wok) with constant rapid stirring and tossing. Ingredients are cut smaller for stir-frying. Both are quick-cooking methods, but stir-frying is faster and hotter. Stir-frying is associated with Asian cuisine."
+  },
+  {
+    "question": "How do I make my cookies chewy instead of crispy?",
+    "answer": "For chewier cookies: 1) Use more brown sugar than white (brown sugar has molasses, retains moisture). 2) Use an extra egg yolk. 3) Use melted butter instead of softened. 4) Don't overbake - remove when edges are set but centers look slightly underdone. 5) Use bread flour instead of all-purpose (higher protein). 6) Let dough rest in fridge 24 hours before baking."
+  },
+  {
+    "question": "What's the proper way to julienne vegetables?",
+    "answer": "Julienne means cutting into thin matchstick shapes (1/8 inch × 1/8 inch × 2-3 inches). Steps: 1) Cut vegetable into 2-3 inch segments. 2) Slice off rounded sides to create flat edges. 3) Cut into 1/8 inch thick slices. 4) Stack slices and cut into 1/8 inch strips. Keep your fingertips curled and knife sharp. Practice makes perfect!"
+  },
+  {
+    "question": "How do I prevent pasta from sticking together?",
+    "answer": "Tips: 1) Use plenty of water (4-6 quarts per pound of pasta). 2) Add salt but NOT oil to the water. 3) Stir pasta frequently during the first 2 minutes. 4) Keep water at a rolling boil. 5) Don't rinse after draining (unless making cold salad). 6) Toss immediately with sauce - the starch helps sauce adhere. If pasta sits, toss with a little reserved pasta water."
+  },
+  {
+    "question": "What's the best way to store fresh herbs?",
+    "answer": "For soft herbs (parsley, cilantro, basil): Trim stems, place in jar with water like flowers, cover loosely with plastic bag, refrigerate (except basil - keep at room temp). For hardy herbs (rosemary, thyme, sage): Wrap in damp paper towel, place in plastic bag, refrigerate. Change water every few days. Most herbs last 1-2 weeks. You can also freeze herbs in oil in ice cube trays."
+  },
+  {
+    "question": "How do I know when oil is hot enough for frying?",
+    "answer": "Methods: 1) Use a thermometer - most frying is 350-375°F. 2) Drop a small piece of bread - it should sizzle immediately and turn golden in 60 seconds. 3) Wooden spoon test - put handle in oil; bubbles should form around it. 4) Flour pinch - should sizzle immediately. Don't overcrowd when frying or temperature drops. Add food gradually."
+  },
+  {
+    "question": "Why is my homemade bread crust too hard?",
+    "answer": "Causes: 1) Oven too hot - try reducing temperature. 2) Baking too long - check internal temp (190-200°F). 3) Too dry environment - place pan of water in oven during baking for steam. 4) Not enough fat in dough. 5) Letting dough dry out during rising. Solutions: Brush with butter after baking, bake at correct temp, and create steam in oven."
+  },
+  {
+    "question": "How do I make a good vinaigrette?",
+    "answer": "Basic ratio: 3 parts oil to 1 part acid (vinegar or lemon juice). Whisk acid with salt, pepper, and optional mustard/honey. Slowly drizzle in oil while whisking constantly. Or shake in jar with lid. Emulsifiers like mustard or honey help it stay mixed. Variations: use different oils (olive, walnut) or vinegars (balsamic, red wine, apple cider). Season to taste."
+  },
+  {
+    "question": "What's the difference between stock and broth?",
+    "answer": "Stock is made from bones (with or without meat) simmered for hours, resulting in rich, gelatinous liquid from collagen. Used as cooking base. Broth is made from meat with some bones, simmered shorter time, lighter and more flavorful. Can be eaten on its own. Stock is thicker and better for sauces/gravy. Both are good for soups. In practice, terms are often used interchangeably."
+  },
+  {
+    "question": "How do I dice an onion properly?",
+    "answer": "1) Cut onion in half through root end. 2) Peel outer layer. 3) Place flat side down. 4) Make horizontal cuts parallel to board (not through root). 5) Make vertical cuts perpendicular to board (not through root). 6) Finally, slice across the cuts to create dice. The root holds onion together. For finer dice, make cuts closer together. Keep fingertips curled back."
+  },
+  {
+    "question": "Why did my custard curdle?",
+    "answer": "Custard curdles when eggs cook too fast or get too hot. Prevention: 1) Use low heat. 2) Stir constantly. 3) Temper eggs by slowly adding hot liquid to eggs while whisking (don't add eggs directly to hot liquid). 4) Don't let mixture boil. 5) Remove from heat at first sign of thickening. 6) Strain if needed. Target temp is 170-180°F. A double boiler helps control heat."
+  },
+  {
+    "question": "How do I properly brown meat?",
+    "answer": "1) Pat meat completely dry with paper towels. 2) Heat pan until very hot with small amount of high smoke-point oil. 3) Season meat right before adding. 4) Don't overcrowd - leave space between pieces. 5) Don't move meat for first 2-3 minutes - let it develop crust. 6) Flip only once. If it sticks, it's not ready. Brown in batches if needed. The fond (brown bits) adds flavor to sauces."
+  },
+  {
+    "question": "What can I substitute for eggs in baking?",
+    "answer": "Per egg: 1) 1/4 cup applesauce (for moisture). 2) 1/4 cup mashed banana (adds flavor). 3) 1 tablespoon ground flaxseed + 3 tablespoons water, let sit 5 minutes. 4) 1/4 cup yogurt. 5) 3 tablespoons aquafaba (chickpea liquid). 6) Commercial egg replacer. For binding, use flax; for moisture, use applesauce/banana. Results vary by recipe."
+  },
+  {
+    "question": "How do I make garlic bread from scratch?",
+    "answer": "Mix 1/2 cup softened butter with 3-4 minced garlic cloves, 2 tablespoons chopped parsley, and pinch of salt. Slice French bread or baguette in half lengthwise. Spread garlic butter generously. Optional: sprinkle with parmesan. Bake at 375°F for 10-12 minutes until golden and crispy. For extra crispy, broil last 1-2 minutes (watch carefully). Slice and serve warm."
+  },
+  {
+    "question": "What's the proper way to wash lettuce?",
+    "answer": "1) Separate leaves and remove core. 2) Fill large bowl with cold water. 3) Submerge lettuce and swish gently - dirt sinks to bottom. 4) Lift lettuce out (don't pour out or dirt redistributes). 5) Repeat if needed. 6) Dry in salad spinner or pat with towels. Store dried lettuce in container with paper towel to absorb moisture. Wet lettuce makes dressing watery."
+  },
+  {
+    "question": "How do I make my own pizza dough?",
+    "answer": "Basic recipe: Mix 2 1/4 tsp yeast with 1 cup warm water and 1 tsp sugar, let sit 5 minutes. Add 2 1/2 cups flour, 2 tbsp olive oil, 1 tsp salt. Knead 5-7 minutes until smooth and elastic. Place in oiled bowl, cover, rise 1-2 hours until doubled. Punch down, divide, shape. Let rest 10 minutes before stretching. For best flavor, let dough cold-ferment in fridge 24-72 hours."
+  },
+  {
+    "question": "Why is my pancake batter lumpy?",
+    "answer": "Lumpy batter is actually GOOD for pancakes! Overmixing develops gluten, making pancakes tough and dense. Mix just until dry ingredients are moistened - lumps are fine. The lumps will cook out. Also: 1) Let batter rest 5-10 minutes before cooking. 2) Don't use a mixer - use a whisk or fork. 3) Mix wet and dry ingredients separately first, then combine gently. Light mixing = fluffy pancakes."
+  },
+  {
+    "question": "How do I properly clean mushrooms?",
+    "answer": "Don't soak mushrooms - they absorb water like sponges. Instead: 1) Brush off dirt with soft brush or paper towel. 2) For very dirty mushrooms, rinse quickly under water and pat dry immediately. 3) Trim stem ends. Don't peel - the skin has flavor and nutrients. If pre-packaged and clean-looking, just wipe with damp cloth. Only clean right before use, not in advance."
+  },
+  {
+    "question": "What's the difference between simmering and boiling?",
+    "answer": "Boiling: Rapid bubbles breaking surface, temperature 212°F (100°C). Used for pasta, blanching vegetables. Simmering: Gentle bubbles occasionally breaking surface, temperature 180-205°F. Used for soups, stews, sauces, poaching. Simmering is more gentle and prevents overcooking or evaporating too much liquid. 'Low and slow' cooking uses simmering to develop flavors and tenderize meat."
+  },
+  {
+    "question": "How do I keep brown sugar soft?",
+    "answer": "Brown sugar hardens when it loses moisture. Solutions: 1) Store in airtight container. 2) Add a piece of bread or marshmallow to container. 3) Use terra cotta brown sugar disk soaked in water. 4) Store in original bag inside sealed container. To soften hardened sugar: microwave with damp paper towel for 20 seconds, or place in oven with water dish at 250°F for 5 minutes."
+  },
+  {
+    "question": "What's the best way to cook bacon?",
+    "answer": "Oven method (best for large batches): Line baking sheet with foil, arrange bacon in single layer. Bake at 400°F for 15-20 minutes depending on thickness. No flipping needed. Stovetop: Cold pan, medium heat, flip occasionally, 8-10 minutes. Remove to paper towels. Save the fat for cooking! Oven bacon is flatter and more evenly cooked."
+  },
+  {
+    "question": "How do I know if baking powder is still good?",
+    "answer": "Test: Add 1 teaspoon baking powder to 1/3 cup hot water. If it bubbles vigorously immediately, it's good. If weak bubbles or no reaction, replace it. Baking powder typically lasts 6-12 months after opening. Write the date on the container. Old baking powder won't give proper rise to baked goods. Store in cool, dry place with lid tightly closed."
+  },
+  {
+    "question": "Why does my cheese sauce get grainy?",
+    "answer": "Cheese sauce gets grainy when cheese gets too hot or cheese with low fat content is used. Prevention: 1) Use low heat. 2) Make a roux (butter + flour) first, then add milk for béchamel base. 3) Remove from heat before adding cheese. 4) Add cheese gradually, stirring until melted. 5) Use good melting cheeses (cheddar, gruyere, fontina). 6) Shred cheese yourself - pre-shredded has anti-caking agents."
+  },
+  {
+    "question": "How do I properly use a meat thermometer?",
+    "answer": "Insert thermometer into thickest part of meat, avoiding bone, fat, or gristle. For poultry, check thigh (165°F). For steaks/roasts, check center (varies by doneness). Leave in for a few seconds until reading stabilizes. Instant-read thermometers are quick; leave-in thermometers stay during cooking. Clean after each use. Don't test too early or you lose juices. Remove meat a few degrees before target - carryover cooking continues."
+  },
+  {
+    "question": "What vegetables should not be stored in the refrigerator?",
+    "answer": "Keep at room temperature: tomatoes (lose flavor when cold), potatoes (cold converts starch to sugar), onions (become soft and moldy), garlic, winter squash, bananas (turn black), and avocados (to ripen). Once tomatoes/avocados are fully ripe, you can refrigerate to extend life. Store potatoes and onions separately - together they spoil faster. Basil also prefers room temp like a bouquet in water."
+  },
+  {
+    "question": "How do I make perfect hard-boiled eggs?",
+    "answer": "Place eggs in pot, cover with cold water by 1 inch. Bring to rolling boil. Remove from heat, cover, let sit 10-12 minutes (11 for large eggs). Transfer to ice bath immediately to stop cooking. Let cool 5 minutes. Crack and peel under running water. For easier peeling, use eggs that are at least a week old. Add 1 tsp baking soda to water. The ice bath prevents green ring around yolk."
+  },
+  {
+    "question": "What's the difference between parboiling and blanching?",
+    "answer": "Blanching: Briefly boil (1-3 minutes) then shock in ice water to stop cooking. Used to: remove skin from tomatoes/peaches, set color in green vegetables, reduce bitterness, or prep for freezing. Parboiling: Partially boil longer (5-10+ minutes) to partially cook. Used before finishing with another method (like parboiling potatoes before roasting). Both involve boiling water, but duration and purpose differ."
+  },
+  {
+    "question": "How do I make buttermilk at home?",
+    "answer": "Easy substitute: Add 1 tablespoon lemon juice or white vinegar to 1 cup milk. Stir and let sit 5-10 minutes until thickened and slightly curdled. Use in any recipe calling for buttermilk. This works with any milk (dairy or plant-based). The acid mimics buttermilk's tanginess and reacts with baking soda. Real cultured buttermilk has deeper flavor, but this substitute works great for baking."
+  },
+  {
+    "question": "What's the best way to peel garlic quickly?",
+    "answer": "Fastest method: Place cloves in a jar or between two bowls, shake vigorously for 15-20 seconds. The skins separate easily. Alternative: Crush cloves gently with flat side of knife, skins slip right off. For many cloves: Separate bulb, microwave 10-15 seconds, skins loosen. Or soak in warm water 5 minutes. Avoid pre-peeled garlic - less flavor and additives."
+  },
+  {
+    "question": "How do I properly sharpen kitchen knives?",
+    "answer": "Use a whetstone: Soak stone 10 minutes. Hold knife at 15-20° angle. Draw blade across stone from heel to tip, 10-15 strokes per side. Start with coarse side, finish with fine side. Use honing steel regularly between sharpening to realign edge (not sharpen). Pull-through sharpeners are easier but remove more metal. Professional sharpening once yearly recommended."
+  },
+  {
+    "question": "What's the difference between Dutch oven and slow cooker?",
+    "answer": "Dutch oven: Heavy pot (usually cast iron) for stovetop or oven cooking. Great for braising, bread baking, high heat searing. Versatile temperature control. Requires monitoring. Slow cooker (Crock-Pot): Electric appliance for unattended low-temp cooking. Set and forget. Better for all-day cooking when you're away. Dutch oven gives better browning and crisping; slow cooker is more convenient."
+  },
+  {
+    "question": "How do I make clarified butter or ghee?",
+    "answer": "Melt butter slowly in saucepan over low heat. Don't stir. White foam forms on top (milk proteins). Skim off foam. Clear golden liquid is clarified butter. For ghee: Continue cooking until milk solids on bottom turn golden brown (nutty aroma). Strain through cheesecloth. Benefits: Higher smoke point (450°F vs 350°F), stores longer, lactose-free. Use for high-heat cooking."
+  },
+  {
+    "question": "Why do recipes tell you to bring ingredients to room temperature?",
+    "answer": "Room temperature ingredients blend more easily and evenly. Cold butter doesn't cream well. Cold eggs don't emulsify properly in batters, causing denser texture. Room temp ingredients help achieve proper volume and texture. For butter: leave out 30-60 minutes. For eggs: place in warm water 5-10 minutes. Affects cakes, cookies, and pastries most. Less critical for recipes without creaming."
+  },
+  {
+    "question": "How do I deglaze a pan properly?",
+    "answer": "After searing meat, remove from pan (keep fond - brown bits). Pour off excess fat, leaving 1-2 tablespoons. Add liquid (wine, stock, vinegar) while pan is hot. Liquid will bubble and steam. Scrape bottom with wooden spoon to release fond. Simmer until reduced by half. This creates flavorful pan sauce. Use 1/2 to 1 cup liquid per pan. Works best with stainless steel pans."
+  },
+  {
+    "question": "What's the secret to fluffy mashed potatoes?",
+    "answer": "1) Use starchy potatoes (Russet, Yukon Gold). 2) Cut evenly, boil in cold salted water. 3) Drain well and let steam dry 2 minutes. 4) Mash or rice while hot. 5) Heat butter and milk/cream before adding. 6) Don't overmix or they get gluey. 7) Use potato ricer for fluffiest texture. Season well with salt. Ratio: 1/2 cup dairy to 2 lbs potatoes."
+  },
+  {
+    "question": "How do I know when bread dough has risen enough?",
+    "answer": "Poke test: Gently press finger 1/2 inch into dough. If indentation stays (doesn't spring back), it's ready. If it springs back quickly, needs more time. If it collapses, it's over-proofed. Dough should roughly double in size. Time varies by temperature: 1-2 hours warm room, 8-12 hours refrigerator, 30-45 minutes very warm spot. Visual cue: puffy and dome-shaped."
+  },
+  {
+    "question": "What's the difference between blanching and shocking?",
+    "answer": "They're two steps of same process. Blanching: Briefly boiling vegetables (1-3 minutes) to set color, soften slightly, or loosen skins. Shocking (ice bath): Immediately plunging in ice water to stop cooking and set bright color. Always do both together. Used for: green beans, asparagus, broccoli before freezing or adding to salads. Skipping shock = overcooking from residual heat."
+  },
+  {
+    "question": "How do I rescue over-whipped cream?",
+    "answer": "If cream is grainy but not butter yet: Gently fold in 1-2 tablespoons fresh liquid cream. Stir slowly until smooth again. Don't whip more. If it's turned to butter: It's too late for whipped cream, but you've made butter! Drain off liquid (buttermilk), rinse butter with cold water, salt it, and use as butter. Prevention: Stop at stiff peaks."
+  },
+  {
+    "question": "What causes bread to have large irregular holes?",
+    "answer": "Large holes usually from: 1) Over-proofing - too much rise time. 2) Uneven shaping - air pockets trapped. 3) Too wet dough. 4) Insufficient degassing after first rise. For even crumb: Punch down dough properly, shape tightly, don't over-proof. For artisan bread with holes (ciabatta, focaccia): High hydration and gentle handling create desired open crumb. Context matters!"
+  },
+  {
+    "question": "How do I make my own vanilla extract?",
+    "answer": "Split 6-8 vanilla beans lengthwise, place in 8 oz vodka (or rum/bourbon). Seal jar, store in cool dark place. Shake weekly. Ready in 2 months, but better at 6+ months. Lasts indefinitely - add more vodka and beans as you use it. Much cheaper than store-bought. Use: 1 teaspoon per recipe. Quality matters: Madagascar beans for classic flavor, Tahitian for floral notes."
+  },
+  {
+    "question": "What's the proper way to measure flour?",
+    "answer": "Spoon-and-level method: Fluff flour in container with spoon. Spoon into measuring cup (don't pack). Level off with straight edge. NEVER scoop with cup (packs flour, adds 20-30% extra). 1 cup flour should weigh 120-125g. For accuracy, use kitchen scale. Too much flour = dry, dense baked goods. Sifted vs unsifted: Recipe specifies if different. Bread flour, AP flour measured same way."
+  },
+  {
+    "question": "How do I prevent avocados from browning?",
+    "answer": "Browning is oxidation. Prevention: 1) Leave pit in unused half. 2) Brush cut surface with lemon/lime juice. 3) Press plastic wrap directly on surface (no air). 4) Store in airtight container with onion slice (sulfur compounds slow oxidation). 5) Submerge in water (short-term). Already brown? Scrape off layer - underneath is fine. Doesn't affect safety, just appearance."
+  },
+  {
+    "question": "What's the difference between broiling and baking?",
+    "answer": "Baking: Even heat surrounds food from all directions, typically 350°F. Good for: cakes, breads, casseroles, roasting. Broiling: Intense direct heat from above, 500-550°F. Like upside-down grilling. Good for: melting cheese, crisping tops, quick-cooking thin items, caramelizing. Broiling is very fast (3-5 min), watch constantly. Food should be 4-6 inches from element. Leave oven door slightly open when broiling."
+  },
+  {
+    "question": "How do I properly defrost meat?",
+    "answer": "Safest: Refrigerator thawing (24 hours per 5 lbs). Place on plate to catch drips. Faster: Cold water bath in sealed bag, change water every 30 minutes (2-3 hours for 1 lb). Fastest: Microwave defrost setting, cook immediately after. NEVER room temperature (bacteria growth). For emergency: cook from frozen (adds 50% cooking time). Refreeze only if thawed in refrigerator and still cold."
+  },
+  {
+    "question": "Why do some recipes call for room temperature eggs but cold butter?",
+    "answer": "It's about texture control. Room temp eggs: emulsify better in batters, incorporate air easier, blend smoothly. Cold butter: for pie crust/biscuits, stays solid creating flaky layers when it melts in oven. Softened butter: for creaming with sugar creates air pockets (cakes, cookies). Each temperature serves a purpose. If recipe specifies, follow it - it affects final texture significantly."
+  },
+  {
+    "question": "How do I make crispy chicken skin?",
+    "answer": "Keys to crispy skin: 1) Pat chicken completely dry with paper towels. 2) Salt skin and air-dry uncovered in fridge 2-12 hours (draws out moisture). 3) Bring to room temp before cooking. 4) Use high heat - oven at 425-450°F or hot pan. 5) Don't move chicken while skin crisps. 6) Start skin-side down. 7) Optional: coat with baking powder (not soda) for extra crisp. Moisture is the enemy!"
+  },
+  {
+    "question": "What's the purpose of resting cookie dough?",
+    "answer": "Resting cookie dough (30 min to 72 hours refrigerated) improves cookies: 1) Flour fully hydrates = better texture. 2) Butter firms up = less spreading. 3) Flavors develop and meld. 4) Dough easier to handle. 5) More even baking. Results: Thicker cookies, richer flavor, chewier texture, more caramelization. Minimum 30 min rest. 24-72 hours ideal. Works especially well for chocolate chip cookies."
+  },
+  {
+    "question": "How do I stop my pie crust from shrinking?",
+    "answer": "Shrinking happens when gluten contracts. Prevention: 1) Don't overwork dough. 2) Let dough rest in fridge 30+ minutes before rolling. 3) Roll larger than needed, trim excess. 4) Don't stretch dough to fit pan - it'll bounce back. 5) Rest again after fitting in pan, 30+ minutes. 6) Use pie weights when blind baking. 7) Keep dough cold throughout process. Patience and cold = no shrinking."
+  },
+  {
+    "question": "What's the difference between kosher salt and table salt?",
+    "answer": "Kosher salt: Larger flakes, no additives (usually), easier to pinch and control. 1 teaspoon kosher ≠ 1 teaspoon table salt. Kosher is less salty by volume (bigger crystals). Table salt: Fine grain, often contains iodine and anti-caking agents. 1:1 substitution: use half table salt amount. Sea salt: Varies by brand. For recipes specifying weight (grams), type doesn't matter. For cooking, kosher preferred. For baking by volume, use recipe's specified type."
+  },
+  {
+    "question": "How do I make perfect poached eggs?",
+    "answer": "1) Use fresh eggs (whites hold together better). 2) Bring water to gentle simmer with splash of vinegar (helps set whites). 3) Create gentle whirlpool with spoon. 4) Crack egg into small cup, slide into center of whirlpool. 5) Cook 3-4 minutes for runny yolk. 6) Remove with slotted spoon. Vinegar optional but helpful. Don't boil water - gentle simmer only. Strain egg beforehand to remove loose whites."
+  },
+  {
+    "question": "Why does my homemade ice cream turn icy?",
+    "answer": "Ice crystals form when: 1) Not enough fat (cream) or sugar - they prevent large crystals. 2) Over-churning = too much air. 3) Temp fluctuations during storage. 4) Too much water content. 5) Not churning enough (improper aeration). Solutions: Use more cream, add corn syrup or alcohol (lowers freezing point), proper churning time, store in back of freezer, press plastic wrap on surface, add stabilizers (egg yolks, cornstarch). Eat within 1-2 weeks."
+  },
+  {
+    "question": "How do I properly clean a wooden cutting board?",
+    "answer": "After each use: Scrub with hot soapy water, rinse, dry immediately (don't soak - causes warping). For deep clean: Sprinkle coarse salt, scrub with half lemon. Or use baking soda paste. For odors: White vinegar or hydrogen peroxide. Sanitize: Diluted bleach solution (1 tbsp per gallon), rinse well. Monthly: Oil with mineral oil or board cream (prevents drying/cracking). Never dishwasher. Stand on edge to dry. Replace if deeply grooved."
+  },
+  {
+    "question": "What's the secret to tender pulled pork?",
+    "answer": "Low and slow is key: 1) Use pork shoulder (Boston butt) - has fat and connective tissue. 2) Season generously with rub. 3) Smoke or roast at 225-250°F for 1.5 hours per pound (8-12 hours total). 4) Internal temp to 195-205°F (collagen breaks down). 5) Wrap in foil during stall (160°F). 6) Rest 30-60 minutes. 7) Pull apart with forks. Fat renders, collagen = gelatin = tender, juicy meat."
+  },
+  {
+    "question": "How do I rescue seized chocolate?",
+    "answer": "Chocolate seizes (turns grainy/clumpy) when small amount of water gets in. Can't return to smooth melted state, but can rescue for baking: Stir in 1 tablespoon warm water or fat (butter, oil, cream) per ounce of chocolate. Mix vigorously - it will eventually smooth out (different texture than original). Use for brownies, ganache, hot chocolate. Prevention: Keep all utensils bone dry, melt gently, don't overheat."
+  },
+  {
+    "question": "What's the purpose of proofing yeast?",
+    "answer": "Proofing (blooming) yeast activates it and confirms it's alive before mixing into dough. Mix yeast with warm water (105-115°F) and sugar. Wait 5-10 minutes. Should foam and bubble. If no activity, yeast is dead - don't use. Modern instant yeast doesn't require proofing (can mix directly with flour), but proofing still useful to verify freshness. Water too hot (>120°F) kills yeast. Too cold (<95°F) won't activate."
+  },
+  {
+    "question": "How do I prevent vegetables from getting soggy in stir-fry?",
+    "answer": "Keys to crisp stir-fry: 1) Very high heat (wok smoking hot). 2) Cut vegetables uniform size. 3) Dry vegetables completely. 4) Don't overcrowd wok (cooks in batches if needed). 5) Keep food moving constantly. 6) Add vegetables in order of cooking time (carrots first, leafy greens last). 7) Add sauce at very end. 8) Serve immediately. High heat + small batches + quick cooking = crisp vegetables."
+  },
+  {
+    "question": "What's the difference between active dry yeast and instant yeast?",
+    "answer": "Active dry yeast: Larger granules, must dissolve in warm water first (proofing). Inactive until hydrated. Use slightly more than instant. Instant yeast (rapid-rise, bread machine yeast): Finer particles, mix directly with flour, no proofing needed. Faster rise (25-50% quicker). More potent per volume. Substitution: 25% less instant for active dry. Both work in all recipes with adjustment. Store both in freezer after opening."
+  },
+  {
+    "question": "How do I make crème fraîche at home?",
+    "answer": "Mix 1 cup heavy cream (not ultra-pasteurized) with 2 tablespoons buttermilk. Cover loosely, leave at room temp 12-24 hours until thickened. Stir, refrigerate. Lasts 2 weeks. Result: tangy, thick, smooth cream that doesn't curdle when heated (unlike sour cream). Uses: soups, sauces, desserts, topping. More subtle than sour cream. Can't whip it. Or buy at store (expensive). Similar to Mexican crema."
+  },
+  {
+    "question": "Why should meat rest after cooking?",
+    "answer": "During cooking, heat drives juices to center. Resting allows juices to redistribute throughout meat. Cut immediately = juices run out onto plate, dry meat. During rest, muscle fibers relax and reabsorb moisture. Temperature rises 5-10°F (carryover cooking) - factor this in. Rest times: steaks 5-10 min, roasts 15-30 min, whole turkey 30-45 min. Cover loosely with foil. Patience = juicier meat."
+  },
+  {
+    "question": "How do I fix a broken mayonnaise or hollandaise?",
+    "answer": "Emulsion broke (separated, curdled): For mayo: Start with 1 tablespoon water or 1 egg yolk in clean bowl. Slowly whisk in broken mayo drop by drop until re-emulsified. For hollandaise: Use 1 tablespoon warm water or 1 fresh yolk. Same technique. Prevention: Add oil/butter slowly, don't rush, use room temp eggs, maintain proper temperature (hollandaise especially), whisk constantly. Temperature shock or going too fast causes breaking."
+  },
+  {
+    "question": "What's the purpose of scoring meat before cooking?",
+    "answer": "Scoring (shallow cuts in surface) serves multiple purposes: 1) Helps marinades penetrate deeper. 2) Prevents curling (especially for steaks with fat cap or fish skin). 3) Renders fat better (duck breast, pork belly). 4) Creates more surface area for crispy texture. 5) Visual appeal. Cut through fat/skin only, not deep into meat. Diamond pattern common. For fish skin: 3-4 shallow slashes. Don't score tender cuts unnecessarily."
+  },
+  {
+    "question": "How do I make perfect tempura batter?",
+    "answer": "Ultra-light Japanese batter secrets: 1) Ice-cold water (add ice cubes). 2) Mix flour and water barely - should be lumpy. 3) Use chopsticks for mixing (prevents overdevelopment). 4) Make fresh for each use (sits = gluten develops). 5) Some recipes add egg, cornstarch, or club soda. 6) Dip cold vegetables/seafood in cold batter, fry at 350-375°F. 7) Don't overmix - lumps are good! Overmixing = heavy, dense coating."
+  },
+  {
+    "question": "Why do some recipes tell you to wrap brisket in foil?",
+    "answer": "The 'Texas Crutch': Wrapping brisket in foil (or butcher paper) at 160-170°F internal temp helps: 1) Push through 'the stall' (where temp plateaus for hours). 2) Speed cooking time. 3) Keep meat moist. 4) Tenderize by steaming in its own juices. Trade-off: Softer bark (crust). Butcher paper = compromise (some moisture retention, bark stays crispier). Unwrapped = longest time, best bark, more smoke flavor. Each method has fans."
+  },
+  {
+    "question": "How do I properly fold in ingredients?",
+    "answer": "Folding gently combines delicate mixtures without deflating air (for soufflés, mousses, whipped cream, meringues). Technique: 1) Add lighter mixture on top of heavier. 2) Use wide rubber spatula. 3) Cut down center to bottom. 4) Scrape along bottom, up side, fold over top. 5) Rotate bowl quarter turn. 6) Repeat until just combined - some streaks okay. Don't stir or mix vigorously. Goal: preserve volume and airiness."
+  },
+  {
+    "question": "What causes curdling in cream soups?",
+    "answer": "Curdling (proteins separate, grainy texture) happens when: 1) Dairy too hot. 2) High acid content (tomatoes, wine). 3) Boiling rather than simmering. 4) Old/past-prime dairy. Prevention: 1) Add dairy at end, warm first. 2) Use full-fat dairy (more stable). 3) Temper dairy (add hot soup to dairy gradually). 4) Never boil after adding dairy. 5) Use cream instead of milk (higher fat). 6) Add starch (flour/cornstarch) as stabilizer."
+  },
+  {
+    "question": "How do I properly store onions and garlic?",
+    "answer": "Both prefer: Cool, dry, dark place with air circulation (pantry, not fridge). Whole onions: Mesh bag or basket, separate from potatoes (each makes the other spoil faster), last 2-3 months. Cut onions: Airtight container in fridge, 7-10 days. Garlic: Loose in basket or bag, lasts 3-6 months. After cut: Peel and store in oil (refrigerate, use within week) or freeze. Don't refrigerate whole onions/garlic - moisture causes sprouting/mold."
+  },
+  {
+    "question": "What's the secret to perfectly cooked quinoa?",
+    "answer": "Steps for fluffy quinoa: 1) Rinse thoroughly (removes bitter saponin coating). 2) Ratio: 1 cup quinoa to 2 cups liquid. 3) Bring to boil, reduce to simmer, cover. 4) Cook 15 minutes without lifting lid. 5) Remove from heat, let sit covered 5 minutes. 6) Fluff with fork. Should look like it has little spirals. If mushy: too much water or overcooked. If crunchy: not enough water or undercooked. Season well with salt."
+  },
+  {
+    "question": "How do I make perfect caramel without burning it?",
+    "answer": "Dry method (no water): Heat sugar in heavy pan over medium, don't stir (swirl pan gently). Goes from clear to amber quickly - watch constantly. Remove at light amber (darkens as sits). Wet method: Sugar + water, cook without stirring until amber. Brush sides with wet pastry brush to prevent crystals. For butterscotch/sauce: Add butter and cream OFF heat (bubbles vigorously). Common mistakes: stirring (crystallizes), too high heat (burns), walking away (burns fast at end)."
+  },
+  {
+    "question": "Why do recipes call for unsalted butter?",
+    "answer": "Unsalted butter preferred in baking for control: Salt content in salted butter varies by brand (1/4 to 1/2 tsp per stick). Using unsalted lets you control exact salt amount in recipe. Unsalted is also fresher (salt is preservative, so salted may be older). For cooking/spreading, salted is fine. Substitution: Reduce recipe salt by 1/4 tsp per stick of salted butter used. Professional bakers always use unsalted."
+  },
+  {
+    "question": "How do I prevent fruit from sinking in cakes?",
+    "answer": "Fruit sinks because it's heavier than batter. Prevention: 1) Toss fruit in flour before adding (coats and lightens). 2) Use smaller fruit pieces. 3) Use thicker batter (reduce liquid slightly). 4) Add fruit to half-filled pan, cover with remaining batter. 5) Partially freeze fruit first. 6) Don't overmix batter (thinner batter = sinking). 7) Fresh fruit better than canned (less heavy/wet). Some sinking is normal in very moist batters."
+  },
+  {
+    "question": "What's the difference between convection and conventional oven?",
+    "answer": "Conventional: Heat from top/bottom elements, no fan. Hot air rises naturally. Uneven heat distribution. Convection: Has fan that circulates hot air. More even cooking, faster (25% less time), better browning. Reduce temp by 25°F when converting recipes. Best for: roasting, cookies (multiple trays), crispy items. Not ideal for: delicate cakes, custards, soufflés (fan disrupts rise). Most ovens have both settings. Convection = more energy efficient."
+  },
+  {
+    "question": "How do I rescue over-salted food?",
+    "answer": "Can't remove salt, but can dilute or balance: 1) Add more unsalted ingredients (water, broth, vegetables). 2) Add acid (lemon juice, vinegar) to balance - doesn't reduce saltiness but improves perception. 3) Add fat (cream, butter) to mellow. 4) Add sweet (sugar, honey) for contrast. 5) Potato trick works slightly (absorbs some salt). 6) Serve with unsalted starch (rice, bread, pasta). Prevention: Season gradually, taste often, salt at end when possible."
+  },
+  {
+    "question": "What's the purpose of adding acid to pie dough?",
+    "answer": "Acid (vinegar or lemon juice, 1 tablespoon per recipe) in pie dough: 1) Tenderizes crust (inhibits gluten development). 2) Prevents browning too quickly. 3) Makes dough more pliable and easier to roll. 4) Reduces shrinkage during baking. 5) Flakier texture. Doesn't taste sour in final product. Alternative: vodka (alcohol evaporates, leaving no taste, also inhibits gluten). Even small amount makes significant difference in texture. Secret weapon of professional bakers."
+  },
+  {
+    "question": "How do I properly reheat rice safely?",
+    "answer": "Rice safety is crucial (Bacillus cereus spores survive cooking, multiply if left out). Reheating: 1) Only reheat once. 2) Reheat to 165°F+ (steaming hot throughout). 3) Add 1-2 tablespoons water, cover. Microwave 1-2 min per cup. Or steam on stovetop. Storage: Cool quickly after cooking (within 1 hour), refrigerate in shallow container, use within 3-4 days. Never leave cooked rice at room temp over 1 hour. Fried rice uses cold rice (less mushy)."
+  },
+  {
+    "question": "Why does my grilled cheese never get crispy?",
+    "answer": "Crispy grilled cheese secrets: 1) Use butter AND mayo (mayo on outside - browns beautifully, adds tang). 2) Medium-low heat (patience!). 3) Press gently with spatula. 4) Don't use too much cheese (won't melt before bread burns). 5) Grate cheese for better melting. 6) Use sturdy bread (sourdough, country white). 7) Cover pan first minute (melts cheese). 8) Don't rush with high heat (burns outside, cold inside). Good crust takes 4-5 minutes per side."
+  }
+]
